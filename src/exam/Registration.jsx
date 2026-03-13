@@ -50,7 +50,7 @@ function Registration() {
             value={formData.name}
             onChange={handleChange}
             required
-          />
+          /><br/><br/>
         </div>
         <div>
           <label htmlFor="email">Email:</label>
@@ -61,7 +61,7 @@ function Registration() {
             value={formData.email}
             onChange={handleChange}
             required
-          />
+          /><br/><br/>
         </div>
         <div>
           <label htmlFor="phone">Contact Number:</label>
@@ -72,7 +72,7 @@ function Registration() {
             value={formData.phone}
             onChange={handleChange}
             required
-          />
+          /><br/><br/>
         </div>
         <div>
           <label htmlFor="location">Location:</label>
@@ -83,7 +83,7 @@ function Registration() {
             value={formData.location}
             onChange={handleChange}
             required
-          />
+          /><br/><br/>
         </div>
         <div>
           <label htmlFor="department">Department:</label>
@@ -94,7 +94,7 @@ function Registration() {
             value={formData.department}
             onChange={handleChange}
             required
-          />
+          /><br/><br/>
         </div>
         <div>
           <label htmlFor="employeeId">Employee ID:</label>
@@ -105,7 +105,7 @@ function Registration() {
             value={formData.employeeId}
             onChange={handleChange}
             required
-          />
+          /><br/><br/>
         </div>
         <button type="submit">Register</button>
       </form>
