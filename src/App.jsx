@@ -4,6 +4,7 @@ import Home from './exam/Home';
 import Registration from './exam/Registration';
 import UserList from './exam/UserList';
 import ApiDemo from './exam/ApiDemo';
+import './style.css';
 
 function App() {
   return (
